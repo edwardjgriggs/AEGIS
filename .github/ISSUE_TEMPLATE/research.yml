@@ -1,0 +1,26 @@
+name: Research feedback
+description: Suggest a source, question a method or correct a document.
+title: "[Research] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use only public, non-sensitive material. For sensitive concerns follow SECURITY.md.
+  - type: input
+    id: section
+    attributes:
+      label: Document or research area
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: Question or proposed change
+      description: Explain the issue and its effect on interpretation. Use invented examples only.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Supporting sources
+      description: Link to the publication record and identify its review status if known.

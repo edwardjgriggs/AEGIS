@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Cite this research protocol as a draft. It reports no experimental findings."
+title: "AEGIS-01 · The Overprivileged AI"
+authors:
+  - family-names: Griggs
+    given-names: Edward
+version: "0.1"
+abstract: >-
+  Proposed independent study of record scope and response filtering for AI
+  agents carrying out routine synthetic enterprise tasks. The protocol
+  distinguishes unnecessary sensitive exposure, completion and disclosure.
+keywords:
+  - AI agents
+  - least privilege
+  - delegated authority
+  - identity and access management
+  - data minimization

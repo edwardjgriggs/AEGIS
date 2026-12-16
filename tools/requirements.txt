@@ -1,0 +1,4 @@
+bibtexparser==1.4.3
+cffconvert==2.0.0
+markdown-it-py==4.0.0
+PyYAML==6.0.3

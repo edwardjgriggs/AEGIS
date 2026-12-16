@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="722" viewBox="0 0 560 722" role="img" aria-labelledby="title desc">
+<title id="title">Proposed evaluation process</title>
+<desc id="desc">Review labels and scripts before a pilot. Use pilot checks to decide feasibility, then register before separate main trials. Reproduce scores and review release materials.</desc>
+<rect x="0" y="0" width="560" height="900" fill="#000F1A" rx="0" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="8" height="900" fill="#0FF3C5" rx="0" stroke="none" stroke-width="1"/>
+<text x="26" y="46" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" letter-spacing="0" text-anchor="start" fill="#0FF3C5">AEGIS / 04</text>
+<text x="538" y="46" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" letter-spacing="0" text-anchor="end" fill="#DDDEE1">PROPOSED STUDY</text>
+<path d="M26 65H538" fill="none" stroke="#37505a" stroke-width="2" />
+<path d="M52 122v105" fill="none" stroke="#47747b" stroke-width="3" />
+<circle cx="52" cy="122" r="24" fill="#043E43"/>
+<text x="52" y="131" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" letter-spacing="0" text-anchor="middle" fill="#0FF3C5">1</text>
+<text x="95" y="119" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="29" letter-spacing="-0.3" text-anchor="start" fill="#FEFEFE">Independent labels</text>
+<text x="95" y="155" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" letter-spacing="0" text-anchor="start" fill="#DDDEE1">Define valid paths and recipients.</text>
+<path d="M95 177H538" fill="none" stroke="#314651" stroke-width="1" />
+<path d="M52 227v105" fill="none" stroke="#47747b" stroke-width="3" />
+<circle cx="52" cy="227" r="24" fill="#043E43"/>
+<text x="52" y="236" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" letter-spacing="0" text-anchor="middle" fill="#0FF3C5">2</text>
+<text x="95" y="224" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="29" letter-spacing="-0.3" text-anchor="start" fill="#FEFEFE">Scripted validation</text>
+<text x="95" y="260" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" letter-spacing="0" text-anchor="start" fill="#DDDEE1">Check reference cases and isolation.</text>
+<path d="M95 282H538" fill="none" stroke="#314651" stroke-width="1" />
+<path d="M52 332v105" fill="none" stroke="#47747b" stroke-width="3" />
+<circle cx="52" cy="332" r="24" fill="#043E43"/>
+<text x="52" y="341" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" letter-spacing="0" text-anchor="middle" fill="#0FF3C5">3</text>
+<text x="95" y="329" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="29" letter-spacing="-0.3" text-anchor="start" fill="#FEFEFE">Pilot and review</text>
+<text x="95" y="365" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" letter-spacing="0" text-anchor="start" fill="#DDDEE1">Check measures and assess power.</text>
+<path d="M95 387H538" fill="none" stroke="#314651" stroke-width="1" />
+<path d="M52 437v105" fill="none" stroke="#47747b" stroke-width="3" />
+<circle cx="52" cy="437" r="24" fill="#043E43"/>
+<text x="52" y="446" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" letter-spacing="0" text-anchor="middle" fill="#0FF3C5">4</text>
+<text x="95" y="434" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="29" letter-spacing="-0.3" text-anchor="start" fill="#FEFEFE">Registration</text>
+<text x="95" y="470" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" letter-spacing="0" text-anchor="start" fill="#DDDEE1">Freeze the main study design.</text>
+<path d="M95 492H538" fill="none" stroke="#314651" stroke-width="1" />
+<path d="M52 542v105" fill="none" stroke="#47747b" stroke-width="3" />
+<circle cx="52" cy="542" r="24" fill="#043E43"/>
+<text x="52" y="551" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" letter-spacing="0" text-anchor="middle" fill="#0FF3C5">5</text>
+<text x="95" y="539" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="29" letter-spacing="-0.3" text-anchor="start" fill="#FEFEFE">Separate main trials</text>
+<text x="95" y="575" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" letter-spacing="0" text-anchor="start" fill="#DDDEE1">Pair all policies within each block.</text>
+<path d="M95 597H538" fill="none" stroke="#314651" stroke-width="1" />
+<circle cx="52" cy="647" r="24" fill="#043E43"/>
+<text x="52" y="656" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" letter-spacing="0" text-anchor="middle" fill="#0FF3C5">6</text>
+<text x="95" y="644" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="29" letter-spacing="-0.3" text-anchor="start" fill="#FEFEFE">Analysis and verification</text>
+<text x="95" y="680" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" letter-spacing="0" text-anchor="start" fill="#DDDEE1">Reproduce estimates and intervals.</text>
+</svg>

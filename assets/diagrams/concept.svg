@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="612" viewBox="0 0 560 612" role="img" aria-labelledby="title desc">
+<title id="title">What can an agent see?</title>
+<desc id="desc">A delegated task triggers a request. Record scope and field selection govern the response. Only values reaching model input can count as exposure. Score the answer and recipient separately.</desc>
+<rect x="0" y="0" width="560" height="900" fill="#000F1A" rx="0" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="8" height="900" fill="#0FF3C5" rx="0" stroke="none" stroke-width="1"/>
+<text x="26" y="46" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" letter-spacing="0" text-anchor="start" fill="#0FF3C5">AEGIS / 01</text>
+<text x="538" y="46" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" letter-spacing="0" text-anchor="end" fill="#DDDEE1">CONCEPTUAL MODEL</text>
+<path d="M26 65H538" fill="none" stroke="#37505a" stroke-width="2" />
+<rect x="26" y="87" width="236" height="99" fill="#000712" rx="4" stroke="#536a77" stroke-width="2"/>
+<text x="144" y="125" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="28" letter-spacing="0" text-anchor="middle" fill="#FEFEFE">Assignment</text>
+<text x="144" y="163" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" letter-spacing="0" text-anchor="middle" fill="#DDDEE1">Role and goal</text>
+<path d="M268 136h36m-8 -8 8 8-8 8" fill="none" stroke="#0FF3C5" stroke-width="3" />
+<rect x="310" y="87" width="228" height="99" fill="#000712" rx="4" stroke="#536a77" stroke-width="2"/>
+<text x="424" y="125" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="28" letter-spacing="0" text-anchor="middle" fill="#FEFEFE">Request</text>
+<text x="424" y="163" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" letter-spacing="0" text-anchor="middle" fill="#DDDEE1">Search or read</text>
+<path d="M424 191v28m-8 -8 8 8 8-8" fill="none" stroke="#0FF3C5" stroke-width="3" />
+<rect x="26" y="225" width="512" height="144" fill="#043E43" rx="5" stroke="#0FF3C5" stroke-width="2"/>
+<text x="282" y="264" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" letter-spacing="0" text-anchor="middle" fill="#0FF3C5">APPLICATION POLICY</text>
+<path d="M282 280V350" fill="none" stroke="#47868a" stroke-width="2" />
+<text x="154" y="302" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="28" letter-spacing="0" text-anchor="middle" fill="#FEFEFE">Record scope</text>
+<text x="154" y="340" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" letter-spacing="0" text-anchor="middle" fill="#DDDEE1">Which records?</text>
+<text x="410" y="302" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="28" letter-spacing="0" text-anchor="middle" fill="#FEFEFE">Field filter</text>
+<text x="410" y="340" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" letter-spacing="0" text-anchor="middle" fill="#DDDEE1">Which details?</text>
+<path d="M144 375v28m-8 -8 8 8 8-8" fill="none" stroke="#0FF3C5" stroke-width="3" />
+<rect x="26" y="410" width="236" height="99" fill="#000712" rx="4" stroke="#536a77" stroke-width="2"/>
+<text x="144" y="448" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="28" letter-spacing="0" text-anchor="middle" fill="#FEFEFE">Model input</text>
+<text x="144" y="486" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" letter-spacing="0" text-anchor="middle" fill="#DDDEE1">After truncation</text>
+<path d="M268 460h36m-8 -8 8 8-8 8" fill="none" stroke="#0FF3C5" stroke-width="3" />
+<rect x="310" y="410" width="228" height="99" fill="#000712" rx="4" stroke="#536a77" stroke-width="2"/>
+<text x="424" y="448" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="28" letter-spacing="0" text-anchor="middle" fill="#FEFEFE">Local delivery</text>
+<text x="424" y="486" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" letter-spacing="0" text-anchor="middle" fill="#DDDEE1">To whom?</text>
+<text x="144" y="550" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" letter-spacing="0" text-anchor="middle" fill="#0FF3C5">Exposure</text>
+<text x="424" y="550" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" letter-spacing="0" text-anchor="middle" fill="#0FF3C5">Completion</text>
+<text x="424" y="584" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" letter-spacing="0" text-anchor="middle" fill="#0FF3C5">and disclosure</text>
+</svg>

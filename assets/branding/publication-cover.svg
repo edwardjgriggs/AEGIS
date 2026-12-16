@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1273" viewBox="0 0 900 1273" role="img" aria-labelledby="title desc">
+<title id="title">AEGIS publication cover template</title>
+<desc id="desc">Editable example for the proposed study design by Edward Griggs. Draft version 0.1.</desc>
+<rect x="0" y="0" width="900" height="1273" fill="#000712" rx="0" stroke="none" stroke-width="1"/>
+<g transform="translate(63 55) scale(0.86)">
+<path d="M20 61 C-5 80 8 100 51 75 C99 47 107 8 69 26" fill="none" stroke="#DDDEE1" stroke-width="4" />
+<path d="M50 10 81 26V69L50 87 19 69V26Z" fill="#000F1A" stroke="#0FF3C5" stroke-width="4"/>
+<path d="M19 26 50 43 81 26 M50 43V87" fill="none" stroke="#0FF3C5" stroke-width="3" />
+<circle cx="50" cy="50" r="16" fill="#000F1A"/>
+<circle cx="50" cy="50" r="12" fill="#0FF3C5"/>
+<path d="M19 81 C48 81 90 39 92 27" fill="none" stroke="#000F1A" stroke-width="10" />
+<path d="M19 81 C48 81 90 39 92 27" fill="none" stroke="#DDDEE1" stroke-width="4" />
+</g>
+<text x="166" y="109" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="29" letter-spacing="2" text-anchor="start" fill="#FEFEFE">AEGIS</text>
+<text x="827" y="109" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" letter-spacing="3" text-anchor="end" fill="#0FF3C5">RESEARCH DRAFT</text>
+<path d="M70 166H828" fill="none" stroke="#536572" stroke-width="2" />
+<text x="69" y="249" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="28" letter-spacing="3" text-anchor="start" fill="#0FF3C5">AEGIS-01</text>
+<text x="65" y="352" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="83" letter-spacing="-4" text-anchor="start" fill="#FEFEFE">The Overprivileged AI</text>
+<text x="69" y="423" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="35" letter-spacing="0" text-anchor="start" fill="#DDDEE1">Proposed study design</text>
+<g transform="translate(190 485) scale(5.2)">
+<path d="M20 61 C-5 80 8 100 51 75 C99 47 107 8 69 26" fill="none" stroke="#DDDEE1" stroke-width="4" />
+<path d="M50 10 81 26V69L50 87 19 69V26Z" fill="#000F1A" stroke="#0FF3C5" stroke-width="4"/>
+<path d="M19 26 50 43 81 26 M50 43V87" fill="none" stroke="#0FF3C5" stroke-width="3" />
+<circle cx="50" cy="50" r="16" fill="#000F1A"/>
+<circle cx="50" cy="50" r="12" fill="#0FF3C5"/>
+<path d="M19 81 C48 81 90 39 92 27" fill="none" stroke="#000F1A" stroke-width="10" />
+<path d="M19 81 C48 81 90 39 92 27" fill="none" stroke="#DDDEE1" stroke-width="4" />
+</g>
+<path d="M70 1062H828" fill="none" stroke="#536572" stroke-width="2" />
+<text x="69" y="1127" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="34" letter-spacing="0" text-anchor="start" fill="#FEFEFE">Edward Griggs</text>
+<text x="69" y="1175" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" letter-spacing="0" text-anchor="start" fill="#DDDEE1">Independent Cybersecurity Research</text>
+<text x="827" y="1175" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" letter-spacing="1" text-anchor="end" fill="#0FF3C5">DRAFT  0.1</text>
+<path d="M72 1210v14" fill="none" stroke="#0FF3C5" stroke-width="2" />
+<path d="M97 1210v6" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M122 1210v6" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M147 1210v6" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M172 1210v6" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M197 1210v14" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M222 1210v6" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M247 1210v6" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M272 1210v6" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M297 1210v6" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M322 1210v14" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M347 1210v6" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M372 1210v6" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M397 1210v6" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M422 1210v6" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M447 1210v14" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M472 1210v6" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M497 1210v6" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M522 1210v6" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M547 1210v6" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M572 1210v14" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M597 1210v6" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M622 1210v6" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M647 1210v6" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M672 1210v6" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M697 1210v14" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M722 1210v6" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M747 1210v6" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M772 1210v6" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M797 1210v6" fill="none" stroke="#526774" stroke-width="2" />
+<path d="M822 1210v14" fill="none" stroke="#526774" stroke-width="2" />
+</svg>

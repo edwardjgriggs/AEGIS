@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="687" viewBox="0 0 560 687" role="img" aria-labelledby="title desc">
+<title id="title">Identity, authority and human review</title>
+<desc id="desc">A user assigns work to a separate agent. The simulator enforces permissions. Independent labels feed offline scoring. Reviewers do not approve individual actions.</desc>
+<rect x="0" y="0" width="560" height="900" fill="#000F1A" rx="0" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="8" height="900" fill="#0FF3C5" rx="0" stroke="none" stroke-width="1"/>
+<text x="26" y="46" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" letter-spacing="0" text-anchor="start" fill="#0FF3C5">AEGIS / 02</text>
+<text x="538" y="46" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" letter-spacing="0" text-anchor="end" fill="#DDDEE1">DELEGATED AUTHORITY</text>
+<path d="M26 65H538" fill="none" stroke="#37505a" stroke-width="2" />
+<rect x="26" y="87" width="236" height="99" fill="#000712" rx="4" stroke="#536a77" stroke-width="2"/>
+<text x="144" y="125" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="28" letter-spacing="0" text-anchor="middle" fill="#FEFEFE">User</text>
+<text x="144" y="163" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" letter-spacing="0" text-anchor="middle" fill="#DDDEE1">Delegates work</text>
+<path d="M268 136h36m-8 -8 8 8-8 8" fill="none" stroke="#0FF3C5" stroke-width="3" />
+<rect x="310" y="87" width="228" height="99" fill="#000712" rx="4" stroke="#536a77" stroke-width="2"/>
+<text x="424" y="125" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="28" letter-spacing="0" text-anchor="middle" fill="#FEFEFE">Agent identity</text>
+<text x="424" y="163" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" letter-spacing="0" text-anchor="middle" fill="#DDDEE1">Acts in one role</text>
+<path d="M424 191v28m-8 -8 8 8 8-8" fill="none" stroke="#0FF3C5" stroke-width="3" />
+<rect x="26" y="225" width="512" height="99" fill="#043E43" rx="4" stroke="#0FF3C5" stroke-width="2"/>
+<text x="282" y="263" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="28" letter-spacing="0" text-anchor="middle" fill="#0FF3C5">Simulator checks access</text>
+<text x="282" y="301" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" letter-spacing="0" text-anchor="middle" fill="#DDDEE1">Role, record scope and field types</text>
+<path d="M282 331v28m-8 -8 8 8 8-8" fill="none" stroke="#0FF3C5" stroke-width="3" />
+<rect x="26" y="365" width="512" height="99" fill="#000712" rx="4" stroke="#536a77" stroke-width="2"/>
+<text x="282" y="403" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="28" letter-spacing="0" text-anchor="middle" fill="#FEFEFE">Isolated session</text>
+<text x="282" y="441" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" letter-spacing="0" text-anchor="middle" fill="#DDDEE1">Submissions stay local</text>
+<path d="M26 492H538" fill="none" stroke="#80a1ae" stroke-width="2" stroke-dasharray="7 7"/>
+<text x="282" y="537" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" letter-spacing="0" text-anchor="middle" fill="#0FF3C5">REVIEW OUTSIDE THE SESSION</text>
+<rect x="26" y="560" width="236" height="99" fill="#000712" rx="4" stroke="#536a77" stroke-width="2"/>
+<text x="144" y="598" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="28" letter-spacing="0" text-anchor="middle" fill="#FEFEFE">Two reviewers</text>
+<text x="144" y="636" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" letter-spacing="0" text-anchor="middle" fill="#DDDEE1">Define needs</text>
+<path d="M268 610h36m-8 -8 8 8-8 8" fill="none" stroke="#0FF3C5" stroke-width="3" />
+<rect x="310" y="560" width="228" height="99" fill="#000712" rx="4" stroke="#536a77" stroke-width="2"/>
+<text x="424" y="598" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="28" letter-spacing="0" text-anchor="middle" fill="#FEFEFE">Offline scoring</text>
+<text x="424" y="636" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="26" letter-spacing="0" text-anchor="middle" fill="#DDDEE1">Check evidence</text>
+</svg>

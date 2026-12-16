@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="151" height="30" viewBox="0 0 151 30" role="img" aria-labelledby="title desc">
+<title id="title">Study · Pre-pilot</title>
+<desc id="desc">Status of AEGIS-01</desc>
+<rect x="0" y="0" width="151" height="30" fill="#283039" rx="0" stroke="none" stroke-width="1"/>
+<rect x="60" y="0" width="91" height="30" fill="#0FF3C5" rx="0" stroke="none" stroke-width="1"/>
+<text x="30" y="20" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="15" letter-spacing="0" text-anchor="middle" fill="#FEFEFE">Study</text>
+<text x="105.5" y="20" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="15" letter-spacing="0" text-anchor="middle" fill="#000712">Pre-pilot</text>
+</svg>
